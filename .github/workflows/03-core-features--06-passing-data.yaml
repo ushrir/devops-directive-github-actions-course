@@ -33,3 +33,4 @@ jobs:
         run: |
           echo "Value from producer:        ${{ needs.producer.outputs.foo }}"
           echo "FOO in consumer:            ${FOO:-<UNSET>}"
+          echo "Foo is :" $FOO
